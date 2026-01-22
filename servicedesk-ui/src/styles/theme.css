@@ -1,0 +1,155 @@
+/* Navbar background */
+.bg-gifmis {
+  background-color: #2f3b4a; /* dark blue-gray like screenshot */
+}
+
+/* Navbar links */
+.nav-link-gifmis {
+  color: #ffffff;
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+.nav-link-gifmis:hover {
+  color: #ffd24d;
+}
+
+/* Active link (Home highlighted) */
+.nav-link.active {
+  background-color: #1f8ad8;
+  border-radius: 3px;
+  color: #fff !important;
+}
+
+/* HOME */
+.license-bar {
+  background: #ffecd6;
+  border-color: #ffd0a6;
+}
+
+.dash-panel .card-header {
+  font-size: 14px;
+  padding: 10px 12px;
+}
+.dash-panel .card-body { background: #fff; }
+
+.empty-ico {
+  font-size: 48px;
+  opacity: 0.35;
+}
+
+/* Dashboard cards */
+.dash-card {
+  border-radius: 2px;
+}
+
+.dash-card-header {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.dash-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dash-caret {
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+/* Table look like screenshot */
+.dash-table th,
+.dash-table td {
+  border-color: #f0f0f0 !important;
+}
+
+/* Chart placeholder box */
+.dash-chart-wrap {
+  min-height: 240px;
+}
+
+.dash-chart-box {
+  height: 180px;
+  border: 1px solid #f0f0f0;
+  background: #fff;
+  display: grid;
+  place-items: center;
+}
+
+/* tiny legend dot */
+.dash-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #999;
+  display: inline-block;
+}
+
+/* License banner like screenshot */
+.dash-license {
+  border: 1px solid #ffb07a;
+  background: #fff3e8;
+}
+
+.dash-license-title {
+  background: #f37021;
+  color: #fff;
+  text-align: center;
+  font-size: 13px;
+  padding: 6px 10px;
+}
+
+.dash-license-body {
+  padding: 18px 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.dash-license-icon {
+  font-size: 42px;
+  color: #f0ad4e;
+  line-height: 1;
+}
+
+/* REQUESTS PAGE */
+/* Requests toolbar layout (two sides like screenshot) */
+.req-toolbar {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.req-search {
+  width: 260px;
+}
+
+/* Requests table look */
+.req-table thead th {
+  font-size: 12px;
+  color: #666;
+  font-weight: 600;
+  border-bottom: 1px solid #eee !important;
+  background: #fafafa;
+}
+
+.req-table tbody td {
+  border-color: #f0f0f0 !important;
+}
+
+.req-selected {
+  background: #cfefff !important; /* light blue like screenshot selected rows */
+}
+
+.req-priority-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: #22c55e; /* green */
+  display: inline-block;
+}
+
